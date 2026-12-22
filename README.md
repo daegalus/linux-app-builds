@@ -28,8 +28,9 @@ The goal of this repository is to provide reliable, automated builds of Linux ap
   - Full feature set including JSON, XML2, GnuTLS, SQLite3, Cairo graphics
   - Image format support (JPEG, PNG, GIF, TIFF, WebP, SVG)
 - **Build Variants**:
-  - **Alpine Linux (musl)**: Static build with minimal dependencies
-  - **Fedora Latest**: Dynamic build with latest libraries
+  - **Alpine Linux (musl)**: Static build with minimal dependencies (`amd64`)
+  - **Ubuntu 24.04 LTS**: Dynamic build for Debian/Ubuntu-based systems (`amd64`, `arm64`)
+  - **Fedora Latest**: Dynamic build with latest libraries (`amd64`, `arm64`)
 
 ### asusctl
 

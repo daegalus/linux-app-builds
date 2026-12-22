@@ -186,7 +186,7 @@ jobs:
             git
 
       - name: Cache Emacs source
-        uses: actions/cache@v3
+        uses: actions/cache@v4
         id: cache-emacs-source
         with:
           path: emacs-${{ env.EMACS_VERSION }}
@@ -434,7 +434,7 @@ jobs:
           pattern: emacs-pgtk-*
 
       - name: Create release
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v2
         with:
           tag_name: emacs-pgtk-${{ env.EMACS_VERSION }}-${{ github.run_number }}
           name: Emacs PGTK ${{ env.EMACS_VERSION }} Build ${{ github.run_number }}
